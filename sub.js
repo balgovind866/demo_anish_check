@@ -1,0 +1,9 @@
+function subs(a,b){
+    return a-b;
+}
+function addone(a,b){
+    return a+b;
+}
+module.exports={
+subs, addone
+}
